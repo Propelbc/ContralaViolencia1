@@ -1,0 +1,18 @@
+/* Páginas interiores: menús de temas, artículos y juegos */
+h1.title{font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.1;margin:0 0 20px;letter-spacing:-.015em}
+nav a[aria-current="page"]{background:var(--lilac);box-shadow:inset 5px 0 0 var(--violet)}
+.art{padding-top:40px}
+.art p,.art .signs{max-width:62ch}
+.back{display:inline-block;margin-bottom:18px;padding:8px 0;font:700 1rem "Bricolage Grotesque",sans-serif;text-decoration:none}
+.back:hover{text-decoration:underline}
+h2.sec{font-size:1.5rem;line-height:1.2;margin:40px 0 10px}
+.hub{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:24px}
+.tile{display:flex;flex-direction:column;align-items:flex-start;gap:6px;text-decoration:none;color:var(--ink);background:var(--surface);border:2px solid var(--ink);border-radius:14px;padding:24px 22px;min-height:168px}
+.tile h3{margin:0;font-size:1.3rem;line-height:1.2}
+.tile p{margin:0;color:var(--muted);font-size:1rem;line-height:1.5}
+.tile .go{margin-top:auto;padding-top:10px;font:800 1rem "Bricolage Grotesque",sans-serif;color:var(--violet)}
+.tile:hover{background:var(--lilac)}
+.art .help{max-width:none;margin-top:40px}
+.pager{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;margin-top:40px;padding-top:20px;border-top:1px solid var(--line);font:700 1rem "Bricolage Grotesque",sans-serif}
+.pager a{text-decoration:none;padding:8px 0}
+.pager a:hover{text-decoration:underline}

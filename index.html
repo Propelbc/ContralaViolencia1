@@ -14,6 +14,7 @@
 <link rel="stylesheet" href="css/marca.css">
 <link rel="stylesheet" href="css/intro.css">
 <link rel="stylesheet" href="css/interactivo.css">
+<link rel="stylesheet" href="css/paginas.css">
 <link rel="stylesheet" href="css/responsive.css">
 </head>
 <body>
@@ -23,10 +24,12 @@
   <a class="brand" href="#inicio">Basta de violencia</a>
   <button class="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
   <nav id="menu"><ul>
+    <li><a href="#inicio">Inicio</a></li>
     <li><a href="#que-es">¿Qué es?</a></li>
     <li><a href="#tipos">Tipos</a></li>
     <li><a href="#prevencion">Prevención</a></li>
-    <li><a href="#interactua">Interactúa</a></li>
+    <li><a href="informate.html">Infórmate</a></li>
+    <li><a href="juegos.html">Juegos</a></li>
     <li><a href="#organismos">Organismos</a></li>
     <li><a href="#contactos">Contactos</a></li>
     <li><a href="#denuncias">Denuncias</a></li>
@@ -80,18 +83,9 @@
   </div>
 </section>
 
-<section id="interactua">
-  <h2 class="title">¿Es violencia o no?</h2>
-  <p class="lead">Lee cada situación y decide. Al final verás tu puntaje.</p>
-  <div class="play" id="quiz"><p class="meta" id="qn"></p><p class="qt" id="qt"></p><div id="qb"><button type="button" data-a="1">Sí es violencia</button><button type="button" data-a="0">No es violencia</button></div><p class="fb" id="qf" aria-live="polite"></p><button type="button" id="qnext" hidden>Siguiente</button></div>
-
-  <h2 class="title sub">Violentómetro</h2>
-  <p class="lead">Mueve la barra y mira qué tan grave se vuelve una conducta. Lo que empieza con una “broma” puede escalar.</p>
-  <div class="play"><input type="range" id="vr" min="0" max="8" value="0" aria-label="Nivel de violencia"><div class="zone z0" id="vz" aria-live="polite"><b id="vt"></b><span id="vm"></span></div></div>
-
-  <h2 class="title sub">Mi compromiso</h2>
-  <p class="lead">Elige tu frase, escribe tu nombre si quieres y crea tu tarjeta. En celular, mantén presionada la imagen para guardarla; en computadora, clic derecho y guardar imagen.</p>
-  <div class="play"><label for="ps">Mi frase</label><select id="ps"><option>Voy a defender a quien lo necesite.</option><option>No me voy a reír de lo que lastima a otros.</option><option>Si veo violencia, voy a avisar a un adulto de confianza.</option><option>Mis palabras van a cuidar, no a dañar.</option></select><label for="pn">Mi nombre (opcional)</label><input type="text" id="pn" maxlength="24" autocomplete="off"><button type="button" id="pb">Crear tarjeta</button><img id="card" alt="Tarjeta de compromiso contra la violencia"></div>
+<section id="mas">
+  <h2 class="title">Sigue aprendiendo</h2>
+  <div class="hub"><a class="tile" href="informate.html"><h3>Infórmate</h3><p>Noviazgo, redes, escuela, familia y cómo ayudar a alguien.</p><span class="go">Leer más</span></a><a class="tile" href="juegos.html"><h3>Juegos y actividades</h3><p>Quiz, violentómetro, mitos y verdades y tu tarjeta de compromiso.</p><span class="go">Jugar</span></a></div>
 </section>
 
 <section id="organismos">
@@ -136,9 +130,5 @@
 <script src="js/carrusel.js" defer></script>
 <script src="js/menu.js" defer></script>
 <script src="js/intro.js" defer></script>
-<script src="js/quiz.js" defer></script>
-<script src="js/violentometro.js" defer></script>
-<script src="js/lazo-data.js" defer></script>
-<script src="js/compromiso.js" defer></script>
 </body>
 </html>

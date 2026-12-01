@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>¿Es violencia o no? · Basta de violencia</title>
+<meta name="description" content="Quiz de cinco situaciones para reconocer la violencia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/header.css">
+<link rel="stylesheet" href="css/contenido.css">
+<link rel="stylesheet" href="css/marca.css">
+<link rel="stylesheet" href="css/interactivo.css">
+<link rel="stylesheet" href="css/paginas.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+<header>
+  <div class="logos"><img src="img/uqroo.webp" alt="Universidad Autónoma del Estado de Quintana Roo"><img class="sq" src="img/ciencias-salud.webp" alt="División de Ciencias de la Salud"><img src="img/enfermeria.webp" alt="Enfermería"></div>
+  <a class="brand" href="index.html">Basta de violencia</a>
+  <button class="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu"><ul>
+    <li><a href="index.html#inicio">Inicio</a></li>
+    <li><a href="index.html#que-es">¿Qué es?</a></li>
+    <li><a href="index.html#tipos">Tipos</a></li>
+    <li><a href="index.html#prevencion">Prevención</a></li>
+    <li><a href="informate.html">Infórmate</a></li>
+    <li><a href="juegos.html" aria-current="page">Juegos</a></li>
+    <li><a href="index.html#organismos">Organismos</a></li>
+    <li><a href="index.html#contactos">Contactos</a></li>
+    <li><a href="index.html#denuncias">Denuncias</a></li>
+  </ul></nav>
+</header>
+
+<main>
+<section class="art">
+  <a class="back" href="juegos.html">‹ Juegos</a>
+  <h1 class="title">¿Es violencia o no?</h1>
+  <p class="lead">Lee cada situación y decide. Al final verás tu puntaje.</p>
+  <div class="play" id="quiz"><p class="meta" id="qn"></p><p class="qt" id="qt"></p><div id="qb"><button type="button" data-a="1">Sí es violencia</button><button type="button" data-a="0">No es violencia</button></div><p class="fb" id="qf" aria-live="polite"></p><button type="button" id="qnext" hidden>Siguiente</button></div>
+
+  <h2 class="title sub">Violentómetro</h2>
+  <p class="lead">Mueve la barra y mira qué tan grave se vuelve una conducta. Lo que empieza con una “broma” puede escalar.</p>
+  <div class="play"><input type="range" id="vr" min="0" max="8" value="0" aria-label="Nivel de violencia"><div class="zone z0" id="vz" aria-live="polite"><b id="vt"></b><span id="vm"></span></div></div>
+  <div class="pager"><a href="juegos.html">‹ Más juegos</a><a href="informate.html">Seguir leyendo ›</a></div>
+</section>
+</main>
+
+<div class="band"><div class="in"><img src="img/uqroo.webp" alt="UQRoo"><img src="img/ciencias-salud.webp" alt="División de Ciencias de la Salud"><img src="img/enfermeria.webp" alt="Enfermería"><p>Proyecto de alumnos de Enfermería para la materia Didáctica para la Salud. División de Ciencias de la Salud, Universidad Autónoma del Estado de Quintana Roo.</p></div></div>
+<a class="sos" href="index.html#contactos">Necesito ayuda</a>
+<footer>Material educativo sobre prevención de la violencia, elaborado por alumnos de Enfermería de la UQRoo. Si estás en peligro, llama al 911.</footer>
+
+<script src="js/menu.js" defer></script>
+<script src="js/quiz.js" defer></script>
+</body>
+</html>
